@@ -10,3 +10,5 @@ else:
     print(f"Total Income: ₹{income}")
     print(f"Total Expenses: ₹{expenses}")
     print(f"Net Savings: ₹{savings}")
+
+# TODO (Reviewer): Consider adding percentage of savings
